@@ -10,3 +10,4 @@ Proyecto de aprendizaje Java y POO
 - Java
 - Git
 - UML
+- python
